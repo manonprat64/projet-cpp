@@ -5,7 +5,7 @@ Ce projet est réalisé dans le cadre du cours _Approfondissement C++_ donné pa
 
 Voici le lien vers le cours : https://daphnegiorgi.github.io/mu5mai04/index.html. 
 
-L’objectif du projet est de créer une animation musicale et graphique d'une balle qui échappe à une suite d'obstacles,  sont représentés par des cercles multicolores. A chaque rebond, la note de musique change. 
+L’objectif du projet est de créer une animation musicale et graphique d'une balle qui échappe à une suite d'obstacles, qui sont représentés par des cercles multicolores. A chaque rebond, la note de musique change. 
 
 Cette animation est créée par Santisouk SISOMSEUN et Manon PRAT. 
 

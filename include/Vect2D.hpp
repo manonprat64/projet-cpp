@@ -49,3 +49,6 @@ struct Vect2D {
         return n > 0.f ? Vect2D(x / n, y / n) : Vect2D();
     }
 };
+
+
+#endif

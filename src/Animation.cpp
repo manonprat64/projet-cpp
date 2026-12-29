@@ -19,7 +19,7 @@ constexpr float RADIUS_STEP = 30.f;
 constexpr float BALL_RADIUS = 10.f;
 constexpr float BALL_SPEED = 420.f;     // en pixels/s
 constexpr float MAX_STEP = 1.f / 480.f; // pas de temps maximal de la physique
-
+}
 
 Animation::Animation(unsigned int seed)
     : rng_(seed), font_(ASSETS_DIR "/DejaVuSans-Bold.ttf"),
@@ -46,7 +46,7 @@ void Animation::restart() {
         const float gapSize = random(50.f, 70.f) * PI / 180.f;
         const float direction = (i % 2 == 0) ? 1.f : -1.f; // un anneau sur deux tourne à l'envers
         const float omega = direction * random(0.5f, 1.2f);
-         const sf::Color color(static_cast<std::uint8_t>(random(80.f, 255.f)),
+        const sf::Color color(static_cast<std::uint8_t>(random(80.f, 255.f)),
                               static_cast<std::uint8_t>(random(80.f, 255.f)),
                               static_cast<std::uint8_t>(random(80.f, 255.f)));
         rings_.emplace_back(CENTER, radius, gapStart, gapSize, omega, color);

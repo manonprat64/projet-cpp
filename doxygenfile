@@ -1,0 +1,28 @@
+# Réglages de Doxygen (les options absentes gardent leur valeur par défaut)
+PROJECT_NAME           = "Ball Escape"
+PROJECT_BRIEF          = "Animation musicale d'une balle qui s'échappe d'une suite d'anneaux"
+OUTPUT_LANGUAGE        = French
+OUTPUT_DIRECTORY       = doc
+
+# Fichiers à documenter ; le README sert de page d'accueil
+INPUT                  = README.md include src
+USE_MDFILE_AS_MAINPAGE = README.md
+IMAGE_PATH             = assets
+
+# On montre aussi les membres privés et le code source
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+
+# Site web uniquement, sans version LaTeX
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+
+# Schémas dessinés par Doxygen, sans avoir besoin de Graphviz
+HAVE_DOT               = NO
+
+# On signale tout ce qui n'est pas documenté
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES

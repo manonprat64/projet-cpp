@@ -14,12 +14,25 @@ namespace {
 // Début de la « Lettre à Élise » de Beethoven, en numéros MIDI (69 = la 440 Hz).
 // Deux notes voisines sont toujours différentes : la note change donc à chaque rebond.
 const std::vector<int> MELODY = {
-    76, 75, 76, 75, 76, 71, 74, 72, 69,
-    60, 64, 69, 71,
-    64, 68, 71, 72,
-    64, 76, 75, 76, 75, 76, 71, 74, 72, 69,
-    60, 64, 69, 71,
-    64, 72, 71, 69};
+    
+    64, 64, 64,
+    64, 64, 64,
+    64, 67, 60, 62, 64,
+    
+    65, 65, 65, 65,
+    65, 64, 64, 64, 64,
+    64, 62, 62, 64, 62, 67,
+
+    
+    64, 64, 64,
+    64, 64, 64,
+    64, 67, 60, 62, 64,
+    
+    65, 65, 65, 65,
+    65, 64, 64, 64, 64,
+    67, 67, 65, 62, 60
+};
+
 
 constexpr unsigned int SAMPLE_RATE = 44100;
 constexpr float NOTE_DURATION = 0.9f; // en secondes
